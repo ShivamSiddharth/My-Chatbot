@@ -1,0 +1,93 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg-base: #0a0c10;
+  --bg-surface: #111318;
+  --bg-elevated: #181c24;
+  --bg-card: #1e232e;
+  --border: rgba(255,255,255,0.07);
+  --border-active: rgba(99,179,237,0.4);
+  --text-primary: #e8eaf0;
+  --text-secondary: #8a93a8;
+  --text-muted: #4a5168;
+  --accent: #63b3ed;
+  --accent-dim: rgba(99,179,237,0.15);
+  --accent-glow: rgba(99,179,237,0.08);
+  --user-bubble: #1a2d4a;
+  --user-border: rgba(99,179,237,0.25);
+  --ai-bubble: #181c24;
+  --ai-border: rgba(255,255,255,0.06);
+  --success: #68d391;
+  --danger: #fc8181;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --font-main: 'Sora', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  font-family: var(--font-main);
+  background: var(--bg-base);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--bg-card);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
+
+/* Markdown styles inside messages */
+.msg-content p { margin-bottom: 0.6em; line-height: 1.7; }
+.msg-content p:last-child { margin-bottom: 0; }
+.msg-content code {
+  font-family: var(--font-mono);
+  background: rgba(0,0,0,0.35);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.85em;
+  color: var(--accent);
+}
+.msg-content pre {
+  background: rgba(0,0,0,0.4);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+  overflow-x: auto;
+  margin: 0.6em 0;
+}
+.msg-content pre code {
+  background: none;
+  padding: 0;
+  color: var(--text-primary);
+}
+.msg-content ul, .msg-content ol {
+  padding-left: 1.4em;
+  margin-bottom: 0.6em;
+}
+.msg-content li { margin-bottom: 0.3em; line-height: 1.6; }
+.msg-content strong { color: #fff; font-weight: 600; }
+.msg-content h1,.msg-content h2,.msg-content h3 {
+  margin: 0.8em 0 0.4em;
+  font-weight: 600;
+  color: #fff;
+}
